@@ -33,7 +33,7 @@
     {
       "id": 1789447036503,
       "active": true,
-      "sort": 3,
+      "sort": 4,
       "btnType": 1,
       "title": "平日限時微醺小包廂",
       "img": "https://www.citymelody.com.tw/web/images/offers_roomset_s.jpg",
@@ -48,7 +48,7 @@
     {
       "id": 1788762591285,
       "active": true,
-      "sort": 5,
+      "sort": 6,
       "btnType": 1,
       "title": "【四大情境】解鎖 優惠升級！",
       "img": "https://www.citymelody.com.tw/web/images/4S-1.jpg",
@@ -63,7 +63,7 @@
     {
       "id": 1788761305339,
       "active": true,
-      "sort": 6,
+      "sort": 8,
       "btnType": 1,
       "title": "【四大情境】解鎖 優惠升級！",
       "img": "https://www.citymelody.com.tw/web/images/4S-2.jpg",
@@ -78,7 +78,7 @@
     {
       "id": 2,
       "active": true,
-      "sort": 7,
+      "sort": 10,
       "btnType": 1,
       "title": "早鳥搶先衝開門 ",
       "img": "https://www.citymelody.com.tw/web/images/offer_earlybird.jpg",
@@ -138,7 +138,7 @@
     {
       "id": 1797146806770,
       "active": true,
-      "sort": 0,
+      "sort": 1,
       "btnType": 1,
       "title": " 跨年狂歡倒數",
       "img": "https://www.citymelody.com.tw/web/images/happynewyear2627.jpg",
@@ -215,7 +215,7 @@
     {
       "id": 1789447036503,
       "active": true,
-      "sort": 3,
+      "sort": 4,
       "btnType": 1,
       "title": "平日限時微醺小包廂",
       "img": "https://www.citymelody.com.tw/web/images/offers_roomset_s.jpg",
@@ -230,7 +230,7 @@
     {
       "id": 1788762591285,
       "active": true,
-      "sort": 5,
+      "sort": 6,
       "btnType": 1,
       "title": "【四大情境】解鎖 優惠升級！",
       "img": "https://www.citymelody.com.tw/web/images/4S-1.jpg",
@@ -245,7 +245,7 @@
     {
       "id": 1788761305339,
       "active": true,
-      "sort": 6,
+      "sort": 8,
       "btnType": 1,
       "title": "【四大情境】解鎖 優惠升級！",
       "img": "https://www.citymelody.com.tw/web/images/4S-2.jpg",
@@ -260,7 +260,7 @@
     {
       "id": 2,
       "active": true,
-      "sort": 7,
+      "sort": 10,
       "btnType": 1,
       "title": "早鳥搶先衝開門 ",
       "img": "https://www.citymelody.com.tw/web/images/offer_earlybird.jpg",
@@ -320,7 +320,7 @@
     {
       "id": 1797146806770,
       "active": true,
-      "sort": 0,
+      "sort": 1,
       "btnType": 1,
       "title": " 跨年狂歡倒數",
       "img": "https://www.citymelody.com.tw/web/images/happynewyear2627.jpg",
