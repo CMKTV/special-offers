@@ -3,7 +3,7 @@
     {
       "id": 1797146806770,
       "active": true,
-      "sort": 1,
+      "sort": 11,
       "btnType": 1,
       "title": " 跨年狂歡倒數",
       "img": "https://www.citymelody.com.tw/web/images/happynewyear2627.jpg",
@@ -18,7 +18,7 @@
     {
       "id": 1789013467950,
       "active": true,
-      "sort": 2,
+      "sort": 12,
       "btnType": 1,
       "title": "深夜K歌狂歡夜！ 7人以上同行",
       "img": "https://www.citymelody.com.tw/web//images/offer_nifgt7.jpg",
@@ -33,7 +33,7 @@
     {
       "id": 1790136147219,
       "active": true,
-      "sort": 4,
+      "sort": 14,
       "btnType": 1,
       "title": "週二白天 4人同行 1人免費",
       "img": "https://www.citymelody.com.tw/web/images/offer_daytime09.jpg",
@@ -48,7 +48,7 @@
     {
       "id": 1789447036503,
       "active": true,
-      "sort": 4,
+      "sort": 13,
       "btnType": 1,
       "title": "平日晚上微醺小包廂",
       "img": "https://www.citymelody.com.tw/web/images/offers_roomset_s.jpg",
@@ -63,7 +63,7 @@
     {
       "id": 1788762591285,
       "active": true,
-      "sort": 6,
+      "sort": 16,
       "btnType": 1,
       "title": "【四大情境】解鎖 優惠升級！",
       "img": "https://www.citymelody.com.tw/web/images/4S-1.jpg",
@@ -78,7 +78,7 @@
     {
       "id": 1788761305339,
       "active": true,
-      "sort": 8,
+      "sort": 18,
       "btnType": 1,
       "title": "【四大情境】解鎖 優惠升級！",
       "img": "https://www.citymelody.com.tw/web/images/4S-2.jpg",
@@ -93,7 +93,7 @@
     {
       "id": 2,
       "active": true,
-      "sort": 9,
+      "sort": 19,
       "btnType": 1,
       "title": "早鳥搶先衝開門 ",
       "img": "https://www.citymelody.com.tw/web/images/offer_earlybird.jpg",
@@ -108,7 +108,7 @@
     {
       "id": 5,
       "active": true,
-      "sort": 11,
+      "sort": 21,
       "btnType": 2,
       "title": "【當月壽星專屬】",
       "img": "https://www.citymelody.com.tw/web/images/offer_birthday.jpg",
@@ -123,7 +123,7 @@
     {
       "id": 4,
       "active": true,
-      "sort": 12,
+      "sort": 22,
       "btnType": 2,
       "title": "親子同遊 福利多多 ",
       "img": "https://www.citymelody.com.tw/web/images/offer_summer3.jpg",
@@ -138,7 +138,7 @@
     {
       "id": 6,
       "active": true,
-      "sort": 10,
+      "sort": 23,
       "btnType": 2,
       "title": "自帶酒類 免開瓶費",
       "img": "https://www.citymelody.com.tw/web/images/offer_corkage2.jpg",
@@ -153,7 +153,7 @@
     {
       "id": 1797310468243,
       "active": true,
-      "sort": 14,
+      "sort": 24,
       "btnType": 2,
       "title": "立享優惠價 (上班族/長青族)",
       "img": "https://www.citymelody.com.tw/web/images/offer_price22.jpg",
@@ -168,7 +168,7 @@
     {
       "id": 1797312390629,
       "active": true,
-      "sort": 15,
+      "sort": 25,
       "btnType": 2,
       "title": "享專屬特約價",
       "img": "https://www.citymelody.com.tw/web/images/offer_price32.jpg",
@@ -215,7 +215,7 @@
     {
       "id": 1797146806770,
       "active": true,
-      "sort": 1,
+      "sort": 11,
       "btnType": 1,
       "title": " 跨年狂歡倒數",
       "img": "https://www.citymelody.com.tw/web/images/happynewyear2627.jpg",
@@ -230,7 +230,7 @@
     {
       "id": 1789013467950,
       "active": true,
-      "sort": 2,
+      "sort": 12,
       "btnType": 1,
       "title": "深夜K歌狂歡夜！ 7人以上同行",
       "img": "https://www.citymelody.com.tw/web//images/offer_nifgt7.jpg",
@@ -245,7 +245,7 @@
     {
       "id": 1790136147219,
       "active": true,
-      "sort": 4,
+      "sort": 14,
       "btnType": 1,
       "title": "週二白天 4人同行 1人免費",
       "img": "https://www.citymelody.com.tw/web/images/offer_daytime09.jpg",
@@ -260,7 +260,7 @@
     {
       "id": 1789447036503,
       "active": true,
-      "sort": 4,
+      "sort": 13,
       "btnType": 1,
       "title": "平日晚上微醺小包廂",
       "img": "https://www.citymelody.com.tw/web/images/offers_roomset_s.jpg",
@@ -275,7 +275,7 @@
     {
       "id": 1788762591285,
       "active": true,
-      "sort": 6,
+      "sort": 16,
       "btnType": 1,
       "title": "【四大情境】解鎖 優惠升級！",
       "img": "https://www.citymelody.com.tw/web/images/4S-1.jpg",
@@ -290,7 +290,7 @@
     {
       "id": 1788761305339,
       "active": true,
-      "sort": 8,
+      "sort": 18,
       "btnType": 1,
       "title": "【四大情境】解鎖 優惠升級！",
       "img": "https://www.citymelody.com.tw/web/images/4S-2.jpg",
@@ -305,7 +305,7 @@
     {
       "id": 2,
       "active": true,
-      "sort": 9,
+      "sort": 19,
       "btnType": 1,
       "title": "早鳥搶先衝開門 ",
       "img": "https://www.citymelody.com.tw/web/images/offer_earlybird.jpg",
@@ -320,7 +320,7 @@
     {
       "id": 5,
       "active": true,
-      "sort": 11,
+      "sort": 21,
       "btnType": 2,
       "title": "【當月壽星專屬】",
       "img": "https://www.citymelody.com.tw/web/images/offer_birthday.jpg",
@@ -335,7 +335,7 @@
     {
       "id": 4,
       "active": true,
-      "sort": 12,
+      "sort": 22,
       "btnType": 2,
       "title": "親子同遊 福利多多 ",
       "img": "https://www.citymelody.com.tw/web/images/offer_summer3.jpg",
@@ -350,7 +350,7 @@
     {
       "id": 6,
       "active": true,
-      "sort": 10,
+      "sort": 23,
       "btnType": 2,
       "title": "自帶酒類 免開瓶費",
       "img": "https://www.citymelody.com.tw/web/images/offer_corkage2.jpg",
@@ -365,7 +365,7 @@
     {
       "id": 1797310468243,
       "active": true,
-      "sort": 14,
+      "sort": 24,
       "btnType": 2,
       "title": "立享優惠價 (上班族/長青族)",
       "img": "https://www.citymelody.com.tw/web/images/offer_price22.jpg",
@@ -380,7 +380,7 @@
     {
       "id": 1797312390629,
       "active": true,
-      "sort": 15,
+      "sort": 25,
       "btnType": 2,
       "title": "享專屬特約價",
       "img": "https://www.citymelody.com.tw/web/images/offer_price32.jpg",
